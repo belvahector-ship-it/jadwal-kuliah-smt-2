@@ -159,14 +159,15 @@ const TUGAS = [
     catatan: 'Kelas diganti penugasan (info dari dosen via grup).\n'
       + 'Paper 1: terkait metode yang digunakan untuk tesis.\n'
       + 'Paper 2: metode yang sama, tetapi diterapkan pada data image atau video.\n'
-      + 'Cara/format pengumpulan belum disebutkan; cek grup kelas atau Kulino.',
+      + 'Pengumpulan lewat Google Form (tombol di bawah).',
     langkah: [
       'Tentukan metode yang akan dipakai untuk tesis',
       'Cari paper 1: penelitian yang memakai metode tersebut',
       'Cari paper 2: metode yang sama pada data image/video',
-      'Kumpulkan sesuai arahan dosen',
+      'Kumpulkan lewat Google Form',
     ],
     links: [
+      { label: 'Google Form', url: 'https://docs.google.com/forms/d/e/1FAIpQLSd7DzJobNVmoizOfeooPywdnUGz70yXJ_koM9Qj8B4ZzltoMw/viewform' },
       { label: 'Kulino', url: 'https://kulino.dinus.ac.id/' },
     ],
   },

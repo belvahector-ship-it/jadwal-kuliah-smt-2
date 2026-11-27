@@ -155,11 +155,12 @@ const TUGAS = [
     matkulId: 'vk',
     judul: 'Cari 2 paper: metode tesis + metode yang sama untuk data image/video',
     mulai: '2026-10-30', // kelas hari itu diganti penugasan
-    deadline: '2026-11-06T19:00', // "deadline hari Jumat"; jam belum disebut, dipakai awal kelas
+    deadline: '2026-12-04T19:00', // diperpanjang dari 6 Nov ke Jumat 4 Des; jam belum disebut, dipakai awal kelas
     catatan: 'Kelas diganti penugasan (info dari dosen via grup).\n'
       + 'Paper 1: terkait metode yang digunakan untuk tesis.\n'
       + 'Paper 2: metode yang sama, tetapi diterapkan pada data image atau video.\n'
-      + 'Pengumpulan lewat Google Form (tombol di bawah).',
+      + 'Pengumpulan lewat Google Form (tombol di bawah).\n'
+      + 'Deadline diperpanjang dari Jumat 6 Nov menjadi Jumat 4 Des 2026.',
     langkah: [
       'Tentukan metode yang akan dipakai untuk tesis',
       'Cari paper 1: penelitian yang memakai metode tersebut',
